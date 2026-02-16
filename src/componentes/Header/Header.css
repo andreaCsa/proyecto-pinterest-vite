@@ -1,0 +1,71 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    border-bottom: 1px solid #eee;
+    padding: 12px 16px;
+  
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .header__left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .header__logo {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #e60023;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  
+  .header__nav {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .header__link {
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .header__link:hover {
+    text-decoration: underline;
+  }
+  
+  .header__center {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .header__search {
+    width: min(680px, 100%);
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid #ddd;
+    outline: none;
+    background: #f5f5f5;
+  }
+  
+  .header__search:focus {
+    border-color: #bbb;
+    background: #fff;
+  }
+  
+  .header__right {
+    width: 36px;
+    height: 36px;
+  }

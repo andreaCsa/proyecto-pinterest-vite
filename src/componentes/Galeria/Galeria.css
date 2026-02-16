@@ -1,0 +1,15 @@
+.galeria {
+    padding: 18px 16px;
+    column-count: 5;
+    column-gap: 14px;
+  }
+  
+  @media (max-width: 1200px) {
+    .galeria { column-count: 4; }
+  }
+  @media (max-width: 900px) {
+    .galeria { column-count: 3; }
+  }
+  @media (max-width: 600px) {
+    .galeria { column-count: 2; }
+  }
