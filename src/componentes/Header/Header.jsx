@@ -2,8 +2,8 @@ import "./Header.css";
 
 export default function Header({ search, setSearch, onSearch, onReset }) {
   const handleSubmit = (e) => {
-    e.preventDefault();     // evita recargar la página
-    onSearch();             // dispara la búsqueda (cambia query)
+    e.preventDefault();     
+    onSearch();             
   };
 
   return (
